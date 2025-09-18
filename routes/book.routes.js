@@ -12,7 +12,7 @@ const { assignId } = require("../middlewares/assignId");
 const router = express.Router();
 
 // CREATE
-router.post("/post", assignId, postBook);
+router.post("/", assignId, postBook);
 
 // READ
 router.get("/", getAllBooks);

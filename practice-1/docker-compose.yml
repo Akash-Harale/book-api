@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: password
+      POSTGRES_USER: akash
+      POSTGRES_DB: book
+    ports:
+      - 5434:5432
+    volumes:
+      - db_data:/var/lib/postgresql/db_data
+
+volumes:
+  db_data:
